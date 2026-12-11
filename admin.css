@@ -1,0 +1,36 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:15px/1.55 system-ui,"Noto Sans Sinhala",sans-serif;background:#f1f5f9;color:#0f172a}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:10px 20px;background:#0B132B;color:#fff}
+.top a{color:#7dd3fc;margin-left:auto;text-decoration:none}.top form{margin:0}
+.logo{font-weight:800;font-size:19px}.logo span{color:#E00034}
+#menuBtn{display:none}.wrap{display:flex;align-items:flex-start}
+nav{width:250px;flex:none;padding:14px;position:sticky;top:60px;max-height:calc(100vh - 60px);overflow:auto}
+nav a{display:block;padding:9px 12px;border-radius:9px;color:#334155;text-decoration:none;font-weight:600}
+nav a:hover{background:#e2e8f0}nav a.on{background:#E00034;color:#fff}
+main{flex:1;min-width:0;max-width:900px;padding:20px}h1{margin:0 0 16px;font-size:24px}h2{font-size:17px;margin:6px 0 10px}h3{margin:6px 0}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px;margin-bottom:14px}.card.slim{padding:12px 18px;margin-bottom:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stats a{text-decoration:none;color:inherit}.stats b{display:block;font-size:32px;color:#E00034}
+.field{display:block;margin:6px 0 12px}.field>span{display:block;font-weight:600;font-size:13px;margin-bottom:4px;color:#475569}
+input[type=text],input[type=password],input[type=search],input[type=date],input:not([type]),textarea,select{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:#fff;color:inherit}
+input[type=color]{width:70px;height:40px;border:1px solid #cbd5e1;border-radius:8px}
+input:focus,textarea:focus,select:focus{outline:2px solid #0089D0;outline-offset:1px}
+.check{display:flex;gap:9px;align-items:center;font-weight:600;margin:6px 0 10px}.check input{width:18px;height:18px}
+button{font:inherit;font-weight:600;padding:8px 14px;border-radius:9px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+button.primary{background:#E00034;border-color:#E00034;color:#fff}button.danger{color:#b91c1c;border-color:#fecaca}
+.row{background:#fff;border:1px solid #e2e8f0;border-radius:12px;margin-bottom:8px}
+.row-head{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:7px 10px}
+.row-head span{display:flex;gap:4px;flex:none}.row-toggle{border:0;text-align:left;flex:1;min-width:0}
+.row-body{padding:6px 16px 8px;border-top:1px solid #e2e8f0}.add{width:100%;border-style:dashed;margin-bottom:18px}
+.image{display:flex;gap:12px;align-items:center}.image>div{flex:1;min-width:0}.image input[type=file]{margin-top:6px;max-width:100%}
+.preview{width:90px;height:68px;object-fit:cover;border-radius:8px;background:#e2e8f0}
+.savebar{position:sticky;bottom:0;display:flex;justify-content:flex-end;align-items:center;gap:14px;padding:12px 0;background:#f1f5f9}
+.savebar span{color:#b45309;font-weight:600}.savebar button{padding:12px 28px}
+.flash{padding:11px 15px;border-radius:10px;background:#dcfce7;color:#166534;font-weight:600}.flash.bad{background:#fee2e2;color:#991b1b}
+.bar{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}.bar input{flex:1;min-width:180px}.bar form{margin:0}
+.entry{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;overflow-wrap:anywhere}.entry p{margin:3px 0}
+.tag{font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:#e0f2fe;color:#075985}.tag.rsvp{background:#ffedd5;color:#9a3412}
+.version{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.login{display:grid;place-items:center;min-height:100vh;background:#0B132B;padding:16px}.login .card{width:100%;max-width:390px}.login button{width:100%;padding:12px}
+code{background:#f1f5f9;padding:1px 5px;border-radius:5px}
+@media(max-width:800px){#menuBtn{display:block}nav{display:none;position:fixed;top:60px;bottom:0;left:0;background:#fff;z-index:4;box-shadow:8px 0 24px #0003}nav.open{display:block}main{padding:14px}.top{gap:8px;padding:10px;font-size:13px}.top .logo{font-size:15px}}

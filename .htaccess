@@ -1,0 +1,8 @@
+# YMCA Pamunugama — basic security (safe for shared hosting)
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Block direct web access to data files
+  RewriteRule ^data/ - [F,L]
+</IfModule>
